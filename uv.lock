@@ -978,7 +978,7 @@ dev = [
 ]
 stubs = [
     { name = "types-oauthlib", specifier = ">=3.1.0" },
-    { name = "types-protobuf", specifier = ">=5.29.1.20241207,<7.0.0.0" },
+    { name = "types-protobuf", specifier = ">=7.37.0.20261223,<7.38.0.0" },
     { name = "types-requests-oauthlib", specifier = ">=1.3.0,<3.0.0" },
 ]
 
@@ -1226,11 +1226,11 @@ wheels = [
 
 [[package]]
 name = "types-protobuf"
-version = "6.32.1.20250918"
+version = "7.37.0.20261223"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/69/5a/bd06c2dbb77ebd4ea764473c9c4c014c7ba94432192cb965a274f8544b9d/types_protobuf-6.32.1.20250918.tar.gz", hash = "sha256:44ce0ae98475909ca72379946ab61a4435eec2a41090821e713c17e8faf5b88f", size = 63780, upload-time = "2025-09-18T02:50:39.391Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/19/89/8d984449a3182363eba7c688de26ffb0449920234b58f985c241db58b37c/types_protobuf-7.37.0.20261223.tar.gz", hash = "sha256:e4d65ce1f6d5aba47c99c62f8ea3c79b39896e4a61ffd53e650f1bb5174f7e7a", size = 72513, upload-time = "2026-12-23T07:58:23.979Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/37/5a/8d93d4f4af5dc3dd62aa4f020deae746b34b1d94fb5bee1f776c6b7e9d6c/types_protobuf-6.32.1.20250918-py3-none-any.whl", hash = "sha256:22ba6133d142d11cc34d3788ad6dead2732368ebb0406eaa7790ea6ae46c8d0b", size = 77885, upload-time = "2025-09-18T02:50:38.028Z" },
+    { url = "https://files.pythonhosted.org/packages/2d/e8/00e2a749855d8ecdc7da88cab20622ace71a5a985fc465cdc1160c606a30/types_protobuf-7.37.0.20261223-py3-none-any.whl", hash = "sha256:07d61ccf1e2e2ffcb4ae9b1a1062209b84dc74b0596731470a8cd6595f4f3f4d", size = 90710, upload-time = "2026-12-23T07:58:22.757Z" },
 ]
 
 [[package]]
